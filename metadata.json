@@ -1,0 +1,8 @@
+{
+  "name": "Patterns of Life | Canifa by Lê Hà",
+  "description": "Trải nghiệm gamification tương tác 8 bước thuộc chiến dịch Thu Đông 2026 Patterns of Life — Canifa by Lê Hà: Nới khung quen, chen nhịp mới.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
